@@ -1,0 +1,204 @@
+/* Reset default browser styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #000, #333);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+    background-color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    margin: 0 18px;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* Skateboard cards */
+.board {
+    background-color: #fff;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.board:hover {
+    transform: translateY(-5px);
+}
+
+.board h2 {
+    color: #e63946;
+    margin-bottom: 10px;
+}
+
+.board img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.board p {
+    font-size: 1rem;
+}
+
+/* About & Contact sections */
+.about,
+.contact {
+    background-color: #fff;
+    padding: 25px;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about h2,
+.contact h2 {
+    margin-bottom: 10px;
+    color: #111;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: "Georgia", "Segoe UI", serif;
+    background-color: #f5f3ef;
+    color: #2b2b2b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #3b2f2f, #6d4c41);
+    color: #fff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #fff;
+    text-align: center;
+    padding: 14px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: #3b2f2f;
+    font-weight: bold;
+    margin: 0 18px;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #a0522d;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* BOOK CARD */
+.board {
+    background-color: #fff;
+    margin-bottom: 28px;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.board:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.board h2 {
+    color: #6d4c41;
+    margin-bottom: 10px;
+}
+
+/* BOOK IMAGE */
+.board img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 12px 0;
+    background-color: #fafafa;
+    padding: 10px;
+}
+
+/* BOOK DESCRIPTION */
+.board p
